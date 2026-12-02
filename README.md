@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/logo.png" alt="MojaManga website logo" width="110" />
+<img src="docs/logo.webp" alt="MojaManga website logo" width="110" />
 
 # MojaManga (Моя Манга)
 
@@ -14,7 +14,7 @@ A web platform for reading manga, manhwa, manhua, and comics in Ukrainian. Users
   <b>English</b> · <a href="README.uk.md">Українська</a>
 </p>
 
-<img src="docs/screenshots/homepage.png" width="100%" alt="MojaManga · Homepage" />
+<img src="docs/screenshots/homepage.webp" width="100%" alt="MojaManga · Homepage" />
 
 </div>
 
@@ -97,19 +97,19 @@ Technical details:
 
 #### Sign In & Sign Up
 
-![Sign In](docs/screenshots/login.png)
-![Sign Up](docs/screenshots/signup.png)
+![Sign In](docs/screenshots/login.webp)
+![Sign Up](docs/screenshots/signup.webp)
 
 #### Transactional Emails
 
-![Email verification template](docs/screenshots/verify-email-request.png)
-![Email change confirmation template](docs/screenshots/change-email-request.png)
-![Password reset confirmation template](docs/screenshots/password-reset-request.png)
+![Email verification template](docs/screenshots/verify-email-request.webp)
+![Email change confirmation template](docs/screenshots/change-email-request.webp)
+![Password reset confirmation template](docs/screenshots/password-reset-request.webp)
 
 #### 403 / 404 Pages
 
-![403 Page](docs/screenshots/403.png)
-![404 Page](docs/screenshots/404.png)
+![403 Page](docs/screenshots/403.webp)
+![404 Page](docs/screenshots/404.webp)
 
 </details>
 

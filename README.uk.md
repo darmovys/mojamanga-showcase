@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/logo.png" alt="Логотип сайту Моя Манга" width="110" />
+<img src="docs/logo.webp" alt="Логотип сайту Моя Манга" width="110" />
 
 # MojaManga (Моя Манга)
 
@@ -14,7 +14,7 @@
   <a href="README.md">English</a> · <b>Українська</b>
 </p>
 
-<img src="docs/screenshots/homepage.png" width="100%" alt="Моя Манга · Головна сторінка" />
+<img src="docs/screenshots/homepage.webp" width="100%" alt="Моя Манга · Головна сторінка" />
 
 </div>
 
@@ -97,19 +97,19 @@
 
 #### Вхід та реєстрація
 
-![Вхід](docs/screenshots/login.png)
-![Реєстрація](docs/screenshots/signup.png)
+![Вхід](docs/screenshots/login.webp)
+![Реєстрація](docs/screenshots/signup.webp)
 
 #### Транзакційні електронні листи
 
-![Лист верифікації електронної пошти](docs/screenshots/verify-email-request.png)
-![Лист підтвердження зміни електронної пошти](docs/screenshots/change-email-request.png)
-![Лист підтвердження скидання паролю](docs/screenshots/password-reset-request.png)
+![Лист верифікації електронної пошти](docs/screenshots/verify-email-request.webp)
+![Лист підтвердження зміни електронної пошти](docs/screenshots/change-email-request.webp)
+![Лист підтвердження скидання паролю](docs/screenshots/password-reset-request.webp)
 
 #### Сторінки 403 / 404
 
-![Сторінка 403](docs/screenshots/403.png)
-![Сторінка 404](docs/screenshots/404.png)
+![Сторінка 403](docs/screenshots/403.webp)
+![Сторінка 404](docs/screenshots/404.webp)
 
 </details>
 

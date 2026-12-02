@@ -34,7 +34,7 @@ The platform is built around team-based scanlation and content pre-moderation.
 
 A responsive homepage layout featuring a Hero slider for recommended titles and a feed of the latest updates. _(Currently displays mock data until the catalog and reader modules are completed.)_
 
-> _[Insert video 1: scrolling through the Hero slider, updates feed, and switching themes]_
+https://github.com/user-attachments/assets/ff396b56-bff0-43cf-8af1-68599096f904
 
 ---
 
@@ -48,7 +48,7 @@ Technical details:
 - The client converts images to WebP and optimizes them before uploading to S3 storage. Static images are cropped client-side to avoid unnecessary server load.
 - Supports cropping animated GIFs while preserving animation. Unlike static images, GIFs are processed on the server since every individual frame must be cropped, which would take significantly longer in the browser.
 
-> _[Insert video 2: custom image cropper in action inside a form]_
+https://github.com/user-attachments/assets/849e3b3e-1e82-4bb1-8e21-e621443c92aa
 
 ---
 
@@ -63,9 +63,9 @@ Technical details:
 
 - Complex form logic is reused across creation, editing, and revision flows for various entity types (titles, teams, creators, etc.).
 
-> _[Insert video 3: filling out the title submission form and opening the help guide]_
->
-> _[Insert video 4: moderation cycle — moderator approving a request and the status updating in "My Requests"]_
+https://github.com/user-attachments/assets/f16dd7fa-08b1-406d-b320-61238f4c6457
+
+https://github.com/user-attachments/assets/67aa8fc2-086f-45a7-a7a2-aa2817f8524f
 
 ---
 
@@ -74,7 +74,7 @@ Technical details:
 - **User profile:** avatar with a banner image, stats, role badges, list of teams, and personal account settings.
 - **Scanlation teams:** public team page displaying titles in progress, along with basic team info editing.
 
-> _[Insert video 5: navigating from a user profile to a team page and its settings]_
+https://github.com/user-attachments/assets/c51d0eb3-1002-4490-8bba-2f8871ef7b40
 
 ---
 
@@ -90,7 +90,7 @@ Technical details:
 - Server-side authentication and role-based access control (RBAC) powered by Better Auth.
 - API endpoints and public forms are protected against abuse via rate limiting (`rate-limiter-flexible`). Select routes also use Cloudflare Turnstile Captcha.
 
-> _[Insert video 6: viewing the "Devices" tab and terminating other sessions]_
+https://github.com/user-attachments/assets/d5c035c2-6c50-44be-87bc-ec3c3332f2b7
 
 <details>
 <summary>Screenshots of authentication, emails, and error pages</summary>
